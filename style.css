@@ -40,7 +40,7 @@ body {
   grid-template-rows: minmax(0, 1fr) var(--img) minmax(0, 1fr);
   align-items: center;
   text-align: center;
-  font-family: "Standard", sans-serif;
+  font-family: "Arial", sans-serif;
   font-size: 21px;
   line-height: 1.2;
   background: var(--bg);
