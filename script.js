@@ -1,6 +1,6 @@
 // edit this list: project name (for grouping only) + file path + title
 const slides = [
-  { project: "Demo Day", src: "videos/demo.mp4", title: "Motion graphic for Parsons MPS Communication Design Demo Day event, in person." },
+  { project: "Demo Day", src: "videos/demo-video.mp4", title: "Motion graphic for Parsons MPS Communication Design Demo Day event, in person." },
   { project: "Demo Day", src: "videos/demo-2.mp4", title: "Motion graphic for Parsons MPS Communication Design Demo Day event, on social media." },
   { project: "Film Screening", src: "videos/machine.mp4", title: "Motion graphic for a film screening of Ghost in the Machine, a film discussing the buried histories behind artificial intelligence." },
   { project: "Film Screening", src: "images/machine-2.jpg", title: "Poster for a film screening of Ghost in the Machine, a film discussing the buried histories behind artificial intelligence." },
