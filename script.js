@@ -9,7 +9,7 @@ const slides = [
   { project: "Loading Plain Paper", src: "videos/loading-plain-paper.gif", title: "A manual on how to load plain paper on a Canon PIXMA TR4700 Series Printer. <a href='https://www.printedmatter.org/catalog/72562/' target='_blank'>(Link)</a>" },
   { project: "A Retrospective", src: "videos/retrospective-cover.gif", title: "A book documenting an end of year presentation of my design work produced over the course of the academic year." },
   { project: "A Retrospective", src: "videos/retrospective.gif", title: "Each spread features a screencap from a video recording, an automatically generated transcript, and the works mentioned." },
-  { project: "Border Index", src: "videos/border-index.gif", title: "Book documenting each block along Atlantic Avenue, scaled according to data from the NYT Extremely Detailed Map of New York City Neighborhoods. <a href='nytimes.com/interactive/2023/upshot/extremely-detailed-nyc-neighborhood-map.html' target='_blank'>(Link)</a>" },
+  { project: "Border Index", src: "videos/border-index.gif", title: "Book documenting each block along Atlantic Avenue, scaled according to data from the NYT Extremely Detailed Map of New York City Neighborhoods." },
   { project: "Border Index", src: "videos/border-index.mp4", title: "Book construction." },
   { project: "Direction", src: "images/direction.png", title: "Typeface based on Japanese street signs." },
   { project: "Thesis", src: "images/34.png", title: "Fourteen accordion books documenting streetscapes along 34th Street using Google Maps busniess categories." },
